@@ -1,0 +1,5 @@
+Welcome to the pizza-bill-generation wiki!
+Pizza Bill Generation App using Core Java
+The Pizza Bill Generation App is a simple yet practical Java-based console application designed to simulate the billing process for a pizza order. Developed using Core Java, it focuses on demonstrating the use of object-oriented programming (OOP) concepts such as classes, objects, inheritance, encapsulation, and method overloading in a real-world scenario. This app allows users to interactively select their preferred pizza options and generates an accurate and detailed bill at the end of the session.
+
+The application starts by presenting a user-friendly menu where the user can choose between Veg and Non-Veg pizzas. After selecting the type, the user is given options to customize their pizza by selecting the size (small, medium, or large), crust type, and various toppings such as extra cheese, mushrooms, olives, and paneer. Additionally, the app offers extras like cold drinks and garlic bread
